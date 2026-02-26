@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CSS Selectors Example</title>
+    <style>
+      /*1. Universal Selector */
+      * {
+        margin: 0px;
+        padding: 25px;
+      }
+
+      /*2. Type Selector */
+
+      /*3. Class Selector */
+
+      /*4. ID Selector */
+
+      /*5. Attribute Selector */
+
+      /*6. Descendant Selector */
+
+      /*7. Child Selector */
+
+      /*8. Adjacent Sibling Selector */
+
+      /*9. General Sibiling Selector */
+
+      /*10. Pseudo-class Selector */
+
+      /*11. Pseudo-element Selector */
+
+      /*12. Grouping Selector */
+    </style>
+  </head>
+  <body>
+    <header id="header">
+      <h1>Main Heading</h1>
+      <p>
+        This paragraph is adjacent to h1 and demonstarates the adjacent sibling
+        selector.
+      </p>
+      <p>This is a regular paragraph howing the type selector.</p>
+
+      <p class="Highlight">
+        This paragraph has a highlight class , demonstarting the class Selector.
+      </p>
+      <input type="text" placeholder="card" />
+
+      <article>
+        <p>
+          This paragraph is inside an article, showing the descendant selector.
+        </p>
+      </article>
+      <ul>
+        <li>Direct Child List Item</li>
+        <li>
+          Another direct child
+          <ul>
+            <li>This is not a direct child of the first ul</li>
+          </ul>
+        </li>
+      </ul>
+
+      <h2>Sub Heading</h2>
+      <p>
+        This is sibling paragrpah to h2, demonstarting the general sibling
+        selector.
+      </p>
+      <div>This is a sibling div to h2.</div>
+
+      <p>This is another sibling paragraph to h2.</p>
+
+      <a href="#">Hover over me to seethe pseudo-class selector in action</a>
+
+      <p>
+        This paragraph demostrates the Pseudo-element selector by styling the
+        first line and first letter.
+      </p>
+
+      <h3>Heading 3</h3>
+
+      <p>
+        The heading h1,h2,h3 use the grouping selector for consistent
+        font-family.
+      </p>
+    </header>
+  </body>
+</html>
